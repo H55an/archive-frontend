@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#f1f5f9"/>
+  <rect x="44" y="28" width="552" height="304" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="44" y="28" width="552" height="58" rx="8" fill="#1e3a5f"/>
+  <rect x="44" y="70" width="552" height="16" fill="#1e3a5f"/>
+  <text x="566" y="63" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="end">مستخرج رسمي — تقرير رصد حقوقي وأممي موثق</text>
+  <rect x="70" y="45" width="90" height="24" rx="4" fill="#0f172a" fill-opacity="0.45"/>
+  <text x="115" y="61" fill="#e2e8f0" font-family="monospace" font-size="11" text-anchor="middle">PDF · VERIFIED</text>
+  <!-- Document lines -->
+  <rect x="260" y="114" width="306" height="12" rx="3" fill="#334155"/>
+  <rect x="330" y="138" width="236" height="9" rx="3" fill="#94a3b8"/>
+  <rect x="210" y="166" width="356" height="8" rx="3" fill="#cbd5e1"/>
+  <rect x="240" y="184" width="326" height="8" rx="3" fill="#cbd5e1"/>
+  <rect x="280" y="202" width="286" height="8" rx="3" fill="#cbd5e1"/>
+  <rect x="220" y="232" width="346" height="8" rx="3" fill="#cbd5e1"/>
+  <rect x="310" y="250" width="256" height="8" rx="3" fill="#cbd5e1"/>
+  <!-- Verification seal -->
+  <circle cx="132" cy="200" r="50" fill="#eff6ff" stroke="#1e3a5f" stroke-width="2" stroke-dasharray="4 3"/>
+  <circle cx="132" cy="200" r="36" fill="none" stroke="#1e3a5f" stroke-width="1.5"/>
+  <text x="132" y="196" fill="#1e3a5f" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">وثيقة</text>
+  <text x="132" y="214" fill="#1e3a5f" font-family="sans-serif" font-size="11" text-anchor="middle">مُطابقة</text>
+  <line x1="74" y1="286" x2="566" y2="286" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="566" y="310" fill="#475569" font-family="sans-serif" font-size="12" text-anchor="end">أرشيف — نسخة محفوظة من المرفق الوثائقي المرجعي</text>
+  <text x="74" y="310" fill="#64748b" font-family="monospace" font-size="11">SHA-256 VERIFIED</text>
+</svg>
